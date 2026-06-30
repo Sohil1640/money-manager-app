@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.Map;
 
-@CrossOrigin(origins = "https://celebrated-malasada-752cf5.netlify.app")
+
 @RestController
 @RequiredArgsConstructor
 public class ProfileController {
